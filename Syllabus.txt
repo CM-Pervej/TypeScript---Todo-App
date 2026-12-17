@@ -1,0 +1,17 @@
+1. Level 1 — Fundamentals
+   Variables, data types, type annotations, operators, conditions, loops, functions.
+
+2. Level 2 — Core TypeScript
+   Arrays, objects, tuples, interfaces, type aliases, union types, type narrowing.
+
+3. Level 3 — Intermediate TypeScript
+   Classes, access modifiers, inheritance, generics, enums, modules, utility types.
+
+4. Level 4 — Advanced TypeScript
+   Advanced types, type guards, generics in depth, asynchronous programming, error handling.
+
+5. Level 5 — Practical Development
+   Build projects, work with APIs, understand project structure, debugging and best practices.
+
+6. Level 6 — Vue.js with TypeScript
+   Vue 3, Composition API, components, props, events, reactivity, routing and API integration.

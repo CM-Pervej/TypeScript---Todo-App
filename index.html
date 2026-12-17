@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeScript Todo App</title>
+</head>
+<body>
+    <h1>TypeScript Todo App</h1>
+    <form id="taskForm">
+        <label for="taskInput">Enter a Task:</label>
+        <input type="text" id="taskInput" placeholder="What do you need to do?" required>
+        <button type="submit">Add Task</button>
+    </form>
+    <div>
+        <h2>My Tasks</h2>
+        <ul id="taskList"></ul>
+
+        <p id="taskCount">Total tasks: 0</p>
+        <script type="module" src="./dist/app.js"></script>
+    </div>
+</body>
+</html>
